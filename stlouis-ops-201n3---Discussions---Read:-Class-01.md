@@ -1,0 +1,1 @@
+System Restore is an invaluable tool for correcting a problem that may have popped up after installing new software or updates.  It will return the whole system to a previous (hopefully functional) configuration.  It does not, however, affect individual files, so it cannot recover items that have been accidentally deleted.
