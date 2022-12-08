@@ -1,0 +1,3 @@
+Helpdesk functions are incredibly important to any organization that uses technology.  This article does an amazing job of breaking down the hard and soft skills necessary to make the customer feel like their issues are heard, appreciated, and being addressed. Those soft skills often get overlooked, but they are critical to the front-facing members of the IT team, as the customer often doesn't know how to report a problem, and only by asking pointed questions in a supportive way will the real problem be uncovered, allowing the customer to be satisfied with the solution and giving the entire organization to be painted in a positive light.
+
+[The Role of the Help Desk Professionsl](https://www.pearsonitcertification.com/articles/article.aspx?p=2260779&seqNum=5)
