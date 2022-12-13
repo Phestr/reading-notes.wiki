@@ -1,0 +1,1 @@
+Today's reading is on SMB and the use and protection of ports 445 and 139.  SMB, or Server Message Block protocol, is used to share resources between clients and servers using response-request.  THis happens over the previously mentioned ports, and has the protocol has a number of dialects.
