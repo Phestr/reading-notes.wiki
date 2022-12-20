@@ -1,0 +1,3 @@
+## Powershell
+
+Powershell is a utility that allows Windows users to use command line access to the system. This can be used by administrator to control most functions of Windows.  Unfortunately, it also allows bad actors to control these same functions should they gain access to the systems.  This sort of attack is invisible to many of the automated protections put in place, so security teams must be fluent in Powershell to adequately protect their systems.
