@@ -1,0 +1,3 @@
+### Virtualizing a Router with pfSense
+
+With a solution such as pfSense, the overhead for starting a new business or office can be greatly reduced.  Recycling older tech to permit new uses is a key tenet of green practices and e-cycling, and can make a huge impact on both carbon footprint of a company and the environment in general. The flexibility of pfSense also makes it a prime tool for many IT applications.
