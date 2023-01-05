@@ -1,0 +1,3 @@
+### Data Restoration, Startup Repair, and Secure Disposal
+
+Data recovery and destruction are crucial areas of IT and cybersecurity.  Hardware fails over time, wither through corrupt data or physical damage, and the ability to recover the data contained can make or break an organization.  Data destruction is necessary to secure data on old systems, allowing disposal of hardware without the danger of sensitive data falling into the wrong hands.  Both can negate corporate espionage and secure company assets.
