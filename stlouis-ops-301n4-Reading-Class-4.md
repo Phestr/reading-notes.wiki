@@ -1,0 +1,1 @@
+The reading for Class 4 focused on Virtual Box networking and network topologies.  A lot of great information that will be very useful in the next weeks.
